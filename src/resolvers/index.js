@@ -1,4 +1,5 @@
-import Resolver from '@forge/resolver';
+import ResolverModule from '@forge/resolver';
+const Resolver = ResolverModule.default?.default || ResolverModule.default || ResolverModule;
 import api, { route } from '@forge/api';
 import { twgAll, Q, userAri, workItemAri } from '../twg.js';
 import { scoreShipSignal } from '../score.js';
